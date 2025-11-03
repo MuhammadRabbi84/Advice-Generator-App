@@ -1,0 +1,45 @@
+@media screen and (min-width: 31.25rem) {
+    .advice-container{
+        width: 28.125rem;
+    }
+    .hidden{
+        display: block;
+    }
+    .mb-divider{
+        display: none;
+    }
+    .text{
+        font-size: 1.75rem;
+        font-weight: 800;
+    }
+    .dice-btn{
+        cursor: pointer;
+        transition: box-shadow 0.3s ease;
+    } 
+    .dice-btn:hover{
+        box-shadow: 0 0 30px var(--primary-green-300);
+    }
+}
+
+@media screen and (min-width: 48rem) {
+    .advice-container{
+        width: 34.375rem;
+        padding: 3rem;
+    }
+    .text{
+        padding-bottom: 2rem;
+    }
+    .divider{
+        margin-block-end: 1.3rem;
+    }
+    .attribution{
+        font-size: 0.75rem;
+    }
+    .attribution a{
+        transition: all 0.3s ease;
+    }
+    .attribution a:hover{
+        color: var(--primary-blue-200);
+        text-decoration: underline;
+    }
+}
